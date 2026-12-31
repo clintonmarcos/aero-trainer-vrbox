@@ -1,0 +1,8 @@
+<resources>
+  <string name="app_name">Cockpit</string>
+  <string name="color_label">Cor</string>
+  <string name="color_amber">Âmbar</string>
+  <string name="color_green">Verde</string>
+  <string name="color_cyan">Ciano</string>
+  <string name="color_magenta">Magenta</string>
+</resources>
